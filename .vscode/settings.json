@@ -1,0 +1,5 @@
+{
+  "java.debug.settings.onBuildFailureProceed": true,
+  "diffEditor.codeLens": true,
+  "java.configuration.updateBuildConfiguration": "interactive"
+}
